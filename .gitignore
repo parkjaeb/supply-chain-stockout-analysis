@@ -1,0 +1,10 @@
+# Local application and operating-system files
+~$*
+*.tmp
+*.db-journal
+*.db-wal
+*.db-shm
+.DS_Store
+Thumbs.db
+.pbi/
+

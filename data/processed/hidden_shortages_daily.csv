@@ -1,0 +1,4 @@
+forecast_date,dc_id,sku_id,requested_closing_cases,confirmed_closing_cases,shortage_cases
+2026-11-19,DC-CHI,PKG-101,700,-100,100
+2026-11-22,DC-CHI,PKG-106,226,-10,10
+2026-11-23,DC-CHI,PKG-106,195,-41,41

@@ -1,0 +1,11 @@
+sku_id,product_name,category,unit_of_measure,units_per_case
+PKG-101,Fiber takeout containers,Containers,case,100
+PKG-102,Paper cold cups,Drinkware,case,500
+PKG-103,Flat drink lids,Drinkware,case,1000
+PKG-104,Kraft carryout bags,Bags,case,250
+PKG-105,Wrapped paper straws,Drinkware,case,2000
+PKG-106,Two-compartment trays,Containers,case,200
+PKG-107,Portion cups,Containers,case,500
+PKG-108,Dinner napkins,Paper goods,case,3000
+PKG-109,Burger wrap sheets,Paper goods,case,1000
+PKG-110,Corrugated catering boxes,Boxes,case,50
